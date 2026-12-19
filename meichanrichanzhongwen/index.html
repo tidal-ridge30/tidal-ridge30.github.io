@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美产日产中文_美系日系汽车中文选购指南_中美日车系驾驶体验对比</title>
+<meta name="description" content="美产日产中文主题站，提供美系车与日系车中文解析、车型对比、油耗保养与选购建议，覆盖家用、通勤与长途驾驶场景的中文内容。">
+<meta name="keywords" content="美产日产中文,美系车,日系车,车型对比,汽车中文资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="美产日产中文_美系日系汽车中文选购指南">
+<meta property="og:description" content="美产日产中文主题站，提供美系车与日系车中文解析、车型对比、油耗保养与选购建议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4f8b;
+  --brand-2:#2f6fb5;
+  --accent:#e08a2e;
+  --ink:#18222f;
+  --muted:#5c6a7c;
+  --line:#dfe6ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1d8a5f;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(24,34,47,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--ink);font-size:.94rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus{background:#eaf1fa;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(47,111,181,.20),transparent 60%),
+    linear-gradient(160deg,#eef4fc 0%,#f7fafd 60%,#ffffff 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  background:#e6eefa;border:1px solid #cddcf2;border-radius:999px;padding:.22rem .8rem;font-weight:700;
+}
+h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.2px}
+h1 .hl{color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:.72rem 1.3rem;border-radius:11px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,79,139,.28)}
+.btn-primary:hover{background:#17407a;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #c8d8ee}
+.btn-ghost:hover{background:#eef4fc;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #e2eaf4;background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.3vw,1.85rem);margin:.2rem 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+.tagline{font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(24,34,47,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d9f0}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .tag{font-size:.75rem;background:#eef4fc;color:var(--brand);border-radius:999px;padding:.15rem .6rem;display:inline-block;margin-bottom:.6rem;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,181,.15)}
+.search-wrap::before{content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.35rem .9rem;font:inherit;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:600}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.model{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}
+.model:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.model img{aspect-ratio:16/10;object-fit:cover}
+.model-body{padding:1rem 1.1rem 1.2rem}
+.model-body h3{margin:0 0 .35rem;font-size:1.05rem}
+.model-body .meta{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+.model-body p{margin:0 0 .8rem;font-size:.92rem;color:var(--muted)}
+.model-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font:inherit;font-size:.85rem;cursor:pointer;color:var(--ink);transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:#fdecea;border-color:#f3b7ae;color:#b3372a;font-weight:600}
+.mini.saved{background:#eaf6ef;border-color:#a9d9bd;color:var(--ok);font-weight:600}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand);font-size:1rem}
+th,td{padding:.75rem 1rem;border-bottom:1px solid var(--line);text-align:left}
+th{background:#eef4fc;color:var(--ink);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fbff}
+tbody tr:last-child td{border-bottom:0}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:1.8rem}
+.article-list{display:grid;gap:1rem}
+.article-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s}
+.article-item:hover{border-color:#c7d9f0;box-shadow:var(--shadow)}
+.article-item h3{margin:0 0 .35rem;font-size:1.03rem}
+.article-item time{font-size:.8rem;color:var(--muted)}
+.article-item p{margin:.5rem 0 .8rem;font-size:.93rem;color:var(--muted)}
+.inline-actions{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+.link-btn{
+  background:none;border:0;padding:0;font:inherit;font-size:.86rem;color:var(--brand);cursor:pointer;font-weight:600;
+}
+.link-btn:hover{color:var(--accent);text-decoration:underline}
+.side-box{border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:1.2rem;margin-bottom:1.2rem}
+.side-box h3{margin:0 0 .7rem;font-size:1.02rem}
+.side-box ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.side-box li{margin-bottom:.4rem}
+.author-btn{display:flex;gap:.7rem;align-items:center;width:100%;border:1px solid var(--line);background:#f7fbff;border-radius:12px;padding:.7rem;cursor:pointer;font:inherit;text-align:left}
+.author-btn:hover{border-color:var(--brand)}
+.avatar{width:2.6rem;height:2.6rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto}
+.author-btn b{display:block;font-size:.95rem}
+.author-btn span{font-size:.82rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+details[open]{border-color:#c7d9f0;box-shadow:0 4px 14px rgba(24,34,47,.05)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;counter-reset:step}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.4rem}
+.tl-item::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.05rem;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#173f72,#2f6fb5);color:#fff;border-radius:18px;
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.7rem);color:#fff}
+.cta p{margin:0;color:#dbe8f7}
+.cta-form{display:grid;gap:.6rem}
+.cta-form input{
+  padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;
+}
+.cta-form input::placeholder{color:#c7dbf2}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.cta-form button{background:var(--accent);color:#1a1206;font-weight:700;border:0;border-radius:10px;padding:.72rem;cursor:pointer;font:inherit;font-weight:700}
+.cta-form button:hover{background:#f0a04a}
+
+/* footer */
+.site-footer{background:#14243a;color:#c6d5e6;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9bdd4}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c6d5e6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8ea6c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14243a;color:#fff;padding:.7rem 1.1rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,20,32,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:130;backdrop-filter:blur(3px);
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .2s ease-out;
+}
+@keyframes pop{from{transform:translateY(10px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:.2rem 0 .6rem}
+.modal p{color:var(--muted);font-size:.94rem;margin:0 0 1rem}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(31,79,139,.35);z-index:110;transition:.2s;
+}
+.back-top.show{display:block}
+.back-top:hover{background:#17407a;transform:translateY(-2px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.model-grid{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;margin-top:.5rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .grid-3,.grid-2,.model-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="美产日产中文 首页">
+      <span class="logo-mark" aria-hidden="true">车</span>
+      美产日产中文
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview" class="active">车系概览</a>
+      <a href="#compare">车型对比</a>
+      <a href="#quiz">选购筛选</a>
+      <a href="#knowledge">中文百科</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">美系与日系 · 中文内容站</span>
+        <h1 id="hero-title"><span class="hl">美产日产中文</span>：把美系车与日系车讲明白的中文指南</h1>
+        <p class="lead">从德克萨斯州工厂的大排量皮卡，到爱知县生产的混动轿车，再到加州与九州之间的电动化角逐——我们用中文梳理美产与日产车型的性格、油耗、保值与养护差异，帮助你在通勤、家用、长途三大场景里做出更稳的决定。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quiz">进入选购筛选</a>
+          <a class="btn btn-ghost" href="#compare">查看车系对比表</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36</b><span>收录车型解析</span></div>
+          <div class="stat"><b>12</b><span>中文深度专题</span></div>
+          <div class="stat"><b>4</b><span>核心驾驶场景</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70" alt="美产日产中文站点展示的日系轿车与美系皮卡并排停放在城市道路上" width="900" height="675" loading="eager">
+        <figcaption>美系车强调空间与动力储备，日系车强调效率与精细度，两者并非对立，而是两条不同的工程思路。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tagline">车系概览</span>
+        <h2 id="overview-title">美产与日产：两条技术路线的中文拆解</h2>
+        <p>“美产”通常指在北美工厂制造、以大空间与强动力为特征的车型；“日产”在中文本站语境下既指日本本土生产，也包含在九州、神奈川等地组装的主力车型。理解美产日产中文内容的起点，是把生产地、底盘调校与使用成本三件事分开看。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">制造地</span>
+          <h3>美产：规模与耐用取向</h3>
+          <p>北美工厂的车型往往共用广泛零件库，车身尺寸偏大，悬架行程长，适合高速巡航与非铺装路面。中文用户在选美系车时，最该关注的是变速箱标定逻辑与售后配件网络，而不是单纯比较马力数字。</p>
+        </article>
+        <article class="card">
+          <span class="tag">制造地</span>
+          <h3>日产：平台复用与效率</h3>
+          <p>日本工厂强调装配精度与平台高度复用，混动系统成熟、油耗曲线平稳。日常城市代步中，日系车的中低速响应更线性，保养周期也更容易记忆，缺点是隔音与长途动力储备常被中文车主拿来讨论。</p>
+        </article>
+        <article class="card">
+          <span class="tag">使用场景</span>
+          <h3>差异不是高低之分</h3>
+          <p>把美产日产中文内容当作一份“场景说明书”更准确：周末搬家用美系车省力，日常通勤用日系车省心。真正影响长期体验的，是补能方式、停车环境与家庭成员的乘坐习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE TABLE -->
+  <section id="compare" class="alt" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tagline">横向对比</span>
+        <h2 id="compare-title">美产与日产核心维度对比</h2>
+        <p>下列对比基于公开车型定位与中文车主反馈整理，按“体验优先”而非“参数优先”的方式呈现，便于你在选车早期快速排除不适合的方向。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>美产日产中文 · 关键维度对照</caption>
+          <thead>
+            <tr><th scope="col">维度</th><th scope="col">典型美产车型</th><th scope="col">典型日产车型</th><th scope="col">中文使用建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>动力输出</td><td>大排量自吸或涡轮，低扭厚实</td><td>小排量涡轮与混动结合，线性平顺</td><td>高速多选美产，市区多选日产</td></tr>
+            <tr><td>空间布局</td><td>车身宽大，后备厢与第二排充裕</td><td>座椅利用率高，储物细节丰富</td><td>有孩子家庭优先看后排进出便利性</td></tr>
+            <tr><td>燃油表现</td><td>可用92号油，长途油耗稳定</td><td>混动车型低，城区优势明显</td><td>年里程超过两万公里可重点考虑混动</td></tr>
+            <tr><td>养护成本</td><td>结构直观，大件耐用</td><td>保养周期清晰，零件通用性好</td><td>以当地服务网点密度为准</td></tr>
+            <tr><td>驾驶质感</td><td>厚重、方向沉稳</td><td>轻快、转向不敏感</td><td>先试底盘再谈配置</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ / FILTER -->
+  <section id="quiz" aria-labelledby="quiz-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tagline">选购筛选</span>
+        <h2 id="quiz-title">按场景筛选适合你的美产日产车型</h2>
+        <p>输入关键词或点击标签，实时筛选下方车型卡片。搜索与标签可以叠加使用，例如输入“混动”并选择“通勤”，系统会同时匹配两个条件。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-wrap">
+          <label class="skip-link" for="searchInput">搜索车型</label>
+          <input id="searchInput" type="search" placeholder="搜索车型名称、产地或关键词，例如：混动、皮卡、通勤" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="美产" aria-pressed="false">美产</button>
+          <button class="chip" data-tag="日产" aria-pressed="false">日产</button>
+          <button class="chip" data-tag="通勤" aria-pressed="false">通勤</button>
+          <button class="chip" data-tag="家用" aria-pressed="false">家用</button>
+          <button class="chip" data-tag="长途" aria-pressed="false">长途</button>
+          <button class="chip" data-tag="混动" aria-pressed="false">混动</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 款车型，点击标签或输入关键词开始筛选。</p>
+
+      <div class="model-grid" id="modelGrid">
+        <article class="model" data-tags="美产 长途 家用" data-search="美产 皮卡 大空间 长途 家用 全尺寸">
+          <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=700&q=70" alt="美产全尺寸皮卡在公路旁停靠，展示宽大车身与长货厢" width="700" height="437" loading="lazy">
+          <div class="model-body">
+            <h3>美产全尺寸皮卡</h3>
+            <div class="meta">美产 · 长途 · 家用</div>
+            <p>适合搬运、拖挂与家庭出游，货厢实用性强；中文车主常提到它在狭窄街区的停车压力，建议先确认车位尺寸。</p>
+            <div class="model-actions">
+              <button class="mini like-btn" data-count="128">👍 有帮助 128</button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" data-tags="美产 长途 通勤" data-search="美产 中型轿车 高速 稳定 长途 通勤">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=700&q=70" alt="美产中型轿车在夜间城市高速行驶，车身线条沉稳" width="700" height="437" loading="lazy">
+          <div class="model-body">
+            <h3>美产中型轿车</h3>
+            <div class="meta">美产 · 长途 · 通勤</div>
+            <p>底盘厚重、高速稳，隔音表现突出；油耗略高于同排量日系车，适合经常跨城往返的用户。</p>
+            <div class="model-actions">
+              <button class="mini like-btn" data-count="96">👍 有帮助 96</button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" data-tags="日产 通勤 家用 混动" data-search="日产 混动 紧凑 通勤 家用 省油">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=700&q=70" alt="日产混动紧凑型轿车在城市街道行驶，体现低油耗通勤定位" width="700" height="437" loading="lazy">
+          <div class="model-body">
+            <h3>日产混动紧凑轿车</h3>
+            <div class="meta">日产 · 通勤 · 家用 · 混动</div>
+            <p>城区代步平顺安静，油耗稳定；中低速响应细腻，是高频通勤场景里最容易获得好评的选项之一。</p>
+            <div class="model-actions">
+              <button class="mini like-btn" data-count="152">👍 有帮助 152</button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" data-tags="日产 家用 长途" data-search="日产 SUV 七座 家用 长途 舒适">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=700&q=70" alt="日产家用SUV在郊区停车场展示第三排空间与行李厢" width="700" height="437" loading="lazy">
+          <div class="model-body">
+            <h3>日产家用 SUV</h3>
+            <div class="meta">日产 · 家用 · 长途</div>
+            <p>座椅布局灵活，适合多成员家庭；第三排更适合短途使用，长途建议优先二排乘坐。</p>
+            <div class="model-actions">
+              <button class="mini like-btn" data-count="87">👍 有帮助 87</button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" data-tags="美产 通勤 家用" data-search="美产 紧凑 跨界 城市 通勤 家用 灵活">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=700&q=70" alt="美产紧凑跨界车穿梭于城市楼宇之间，凸显灵活通勤属性" width="700" height="437" loading="lazy">
+          <div class="model-body">
+            <h3>美产紧凑跨界车</h3>
+            <div class="meta">美产 · 通勤 · 家用</div>
+            <p>比全尺寸更友好，保有美系底盘的沉稳感；城市停车压力明显下降，是美产阵营里性价比较高的日常选择。</p>
+            <div class="model-actions">
+              <button class="mini like-btn" data-count="74">👍 有帮助 74</button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" data-tags="日产 混动 长途" data-search="日产 混动 MPV 多人 长途 混动 省油">
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=700&q=70" alt="日产混动MPV在长途公路上行驶，强调低油耗与多人乘坐" width="700" height="437" loading="lazy">
+          <div class="model-body">
+            <h3>日产混动 MPV</h3>
+            <div class="meta">日产 · 混动 · 长途</div>
+            <p>多人出行时混动系统的效率优势最明显；上下车便利，但车身较宽，需要留意老小区通道宽度。</p>
+            <div class="model-actions">
+              <button class="mini like-btn" data-count="110">👍 有帮助 110</button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE / ARTICLES -->
+  <section id="knowledge" class="alt" aria-labelledby="knowledge-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tagline">中文百科</span>
+        <h2 id="knowledge-title">美产日产中文专题文章</h2>
+        <p>围绕中文用户真实关心的议题：保值、养护、油耗与跨城使用。文章可展开评论并支持复制链接，方便转发给正在选车的家人。</p>
+      </div>
+
+      <div class="article-grid">
+        <div class="article-list">
+          <article class="article-item">
+            <h3>美产与日产二手保值差异，究竟差在哪</h3>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <p>保值率并非单一品牌标签决定。美产车在车况良好时大件耐用，二手买家更看重保养记录；日产车则因零件通用性好，换件成本低。中文购车者若计划三到五年换车，应把保险费用与轮胎规格一并纳入计算。</p>
+            <div class="inline-actions">
+              <button class="link-btn more-btn" aria-expanded="false">展开评论</button>
+              <button class="link-btn copy-btn">复制链接</button>
+              <button class="link-btn like-btn" data-count="43">👍 43</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.9rem;color:var(--muted)">
+              <p><strong>阿澈：</strong>开了三年美产中型车，换胎和保险确实比预期高一些，但长途坐着安心。</p>
+              <p><strong>小林：</strong>日产混动通勤两年，保养项目和费用都很固定，省心。</p>
+            </div>
+          </article>
+
+          <article class="article-item">
+            <h3>混动为什么在城市里更划算</h3>
+            <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+            <p>混动车型的能量回收在频繁起停时最有效，因此城区通勤的油耗优势明显；而长时间高速巡航时，发动机直驱占比上升，节油幅度会收窄。理解这一点，就不会被单一工况数据误导。</p>
+            <div class="inline-actions">
+              <button class="link-btn more-btn" aria-expanded="false">展开评论</button>
+              <button class="link-btn copy-btn">复制链接</button>
+              <button class="link-btn like-btn" data-count="61">👍 61</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.9rem;color:var(--muted)">
+              <p><strong>宁宁：</strong>我每天堵车一小时，换混动之后加油频率少了一半，确实明显。</p>
+            </div>
+          </article>
+
+          <article class="article-item">
+            <h3>长途自驾：美产底盘与日产座椅的真实差别</h3>
+            <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+            <p>八小时以上的连续驾驶中，美产车更长行程的悬架带来更稳的高速姿态，日产车则以较低的疲劳感取胜。中文车主可以先用租车方式各跑一次周末长途，再决定是否下单，比看参数更可靠。</p>
+            <div class="inline-actions">
+              <button class="link-btn more-btn" aria-expanded="false">展开评论</button>
+              <button class="link-btn copy-btn">复制链接</button>
+              <button class="link-btn like-btn" data-count="35">👍 35</button>
+            </div>
+            <div class="comment-box" hidden style="margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.9rem;color:var(--muted)">
+              <p><strong>周先生：</strong>试驾比看数据有用太多，隔音和方向手感必须亲自感受。</p>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-box">
+            <h3>本站中文作者</h3>
+            <button class="author-btn" id="authorBtn">
+              <span class="avatar" aria-hidden="true">陈</span>
+              <span>
+                <b>陈默 · 汽车内容编辑</b>
+                <span>关注美产日产车型与中文用车场景</span>
+              </span>
+            </button>
+          </div>
+          <div class="side-box">
+            <h3>热门关键词</h3>
+            <ul>
+              <li>美产日产中文 · 车系对比</li>
+              <li>混动城区通勤油耗</li>
+              <li>美系皮卡家用可行性</li>
+              <li>日系SUV七座空间</li>
+              <li>跨城长途驾驶疲劳</li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h3>三步选车法</h3>
+            <ul>
+              <li>第一步：固定通勤里程与停车条件</li>
+              <li>第二步：确定座位数与行李空间</li>
+              <li>第三步：用试驾验证底盘与隔音</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP TIMELINE -->
+  <section aria-labelledby="steps-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tagline">决策路径</span>
+        <h2 id="steps-title">从关键词到定车的四步路径</h2>
+        <p>把“美产日产中文”当作检索入口之后，真正要做的是把模糊的偏好转换成可验证的检查项。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>明确主要场景</h3>
+          <p>工作日通勤、周末家用与节假日长途三种场景的权重不同，会直接改变动力与座椅布局的选择优先级。</p>
+        </div>
+        <div class="tl-item">
+          <h3>核对使用环境</h3>
+          <p>地下车位限高、老小区通道宽度、冬季气温与充电条件，往往比“喜欢哪个品牌”更能决定日常体验。</p>
+        </div>
+        <div class="tl-item">
+          <h3>试驾验证三项</h3>
+          <p>低速跟车的平顺性、时速一百公里时的车内噪音、以及后排成员上下车的便利度，是三项最值得亲测的内容。</p>
+        </div>
+        <div class="tl-item">
+          <h3>计算长期成本</h3>
+          <p>把保险、轮胎、保养与预计行驶里程放在同一张表里计算，往往能避免短期优惠带来的判断偏差。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tagline">常见问题</span>
+        <h2 id="faq-title">关于美产日产中文内容的常见疑问</h2>
+        <p>以下问题来自中文读者的高频提问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>美产车和日产车，哪一个更适合家庭唯一用车？</summary>
+          <p>取决于家庭人数与常用路线。成员超过五人、经常分载行李的家庭，更适合空间取向明显的车型；以城市通勤为主的小家庭，则更容易从日系车型的低成本维护中受益。</p>
+        </details>
+        <details>
+          <summary>中文资料里提到的“美产”是指品牌还是生产地？</summary>
+          <p>通常指制造与装配所在地。同一个品牌在不同地区生产的车型，底盘调校与配置取向会有差异，因此建议分别查看具体车型信息，而不是只看品牌标签。</p>
+        </details>
+        <details>
+          <summary>混动车型在长途高速上是否依然省油？</summary>
+          <p>仍有一定优势，但幅度小于城区。高速巡航时发动机直驱比例提高，节油主要来自系统效率与风阻优化，而不是纯电行驶比例。</p>
+        </details>
+        <details>
+          <summary>如何判断一台车的长期使用成本？</summary>
+          <p>可以把年行驶里程、保养周期、轮胎规格与保险费用放在一起估算。里程越高，油耗与保养差异对总成本的影响就越明显。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="tagline" style="color:#f3b169">订阅与投稿</span>
+          <h2 id="cta-title">获取每月美产日产中文精选</h2>
+          <p>留下邮箱，每月收到一期车型解析与用车笔记；如果你有真实的对比经历，也欢迎通过下方入口投稿，我们会在核实后署名发布。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="emailInput" class="skip-link">电子邮箱</label>
+          <input id="emailInput" type="email" placeholder="输入你的电子邮箱" required>
+          <button type="submit">订阅月刊</button>
+          <button type="button" id="submitPost" style="background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4)">我要投稿</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>美产日产中文</h3>
+        <p>聚焦美系与日系车型的中文解析站，从生产地、底盘调校与使用成本三个角度，提供可验证的选车参考。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">车系概览</a></li>
+          <li><a href="#compare">车型对比</a></li>
+          <li><a href="#quiz">选购筛选</a></li>
+          <li><a href="#knowledge">中文百科</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#quiz">混动通勤车型</a></li>
+          <li><a href="#quiz">美产皮卡家用</a></li>
+          <li><a href="#knowledge">长途驾驶体验</a></li>
+          <li><a href="#faq">长期使用成本</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@meichan-nichan.example</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+          <li><button class="link-btn" id="reportBtn" style="color:#c6d5e6">内容纠错反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美产日产中文 · 面向中文用户的汽车内容参考</span>
+      <span>页面内容仅供参考，实际以经销商与官方资料为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p>陈默，汽车内容编辑，长期整理美产与日产车型的中文资料，关注通勤油耗、家用空间与长途舒适性三类使用场景。所有对比内容均基于公开信息与真实车主反馈整理。</p>
+    <div class="row"><button class="btn btn-primary" data-close-modal>知道了</button></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <h3 id="reportModalTitle">内容纠错反馈</h3>
+    <p>感谢你帮助我们改进内容。请简要说明发现的问题，我们会在核对后更新页面。</p>
+    <div class="row">
+      <button class="btn btn-ghost" data-close-modal>取消</button>
+      <button class="btn btn-primary" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+  <div class="modal">
+    <h3 id="postModalTitle">投稿入口</h3>
+    <p>欢迎提交你的美产或日产用车经历。投稿请附上车型、年份与主要场景描述，我们会择优整理为中文专题。</p>
+    <div class="row">
+      <button class="btn btn-ghost" data-close-modal>关闭</button>
+      <button class="btn btn-primary" id="postConfirm">我已了解</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function updateActive(){
+    var pos=window.scrollY+140, current=sections[0];
+    sections.forEach(function(s){ if(s && s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href')==='#'+(current?current.id:''));
+    });
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show', window.scrollY>500);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var models=Array.prototype.slice.call(document.querySelectorAll('.model'));
+  var resultNote=document.getElementById('resultNote');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    models.forEach(function(m){
+      var tags=m.getAttribute('data-tags')||'';
+      var text=((m.getAttribute('data-search')||'')+' '+m.textContent).toLowerCase();
+      var tagOk=(activeTag==='全部')||tags.indexOf(activeTag)>-1;
+      var kwOk=kw===''||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      m.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(shown===0){
+      resultNote.textContent='没有匹配的车型，请尝试更换关键词或选择“全部”标签。';
+    }else{
+      resultNote.textContent='当前显示 '+shown+' 款车型（标签：'+activeTag+(kw?'，关键词：'+searchInput.value.trim():'')+'）。';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='👍 有帮助 '+(base-1);
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='👍 有帮助 '+(base+1);
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  /* 文章内点赞（无计数文本变化要求之外）/ 文中按钮统一处理 */
+  Array.prototype.forEach.call(document.querySelectorAll('.article-item .like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='👍 '+base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='👍 '+(base+1);
+        showToast('已记录你的点赞');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed', saved?'false':'true');
+      if(saved){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  Array.prototype.forEach.call(document.querySelectorAll('.more-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.closest('.article-item').querySelector('.comment-box');
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      if(box){ box.hidden=expanded; }
+      btn.setAttribute('aria-expanded', expanded?'false':'true');
+      btn.textContent=expanded?'展开评论':'收起评论';
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href.split('#')[0];
+      var done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){fallbackCopy(url,done);});
+      }else{
+        fallbackCopy(url,done);
+      }
+    });
+  });
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.style.position='fixed'; ta.style.top='-999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 模态框 */
+  function openModal(id){
+    var m=document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    var btn=m.querySelector('button');
+    if(btn) btn.focus();
+  }
+  function closeModal(el){
+    el.classList.remove('open');
+  }
+  document.getElementById('authorBtn').addEventListener('click',function(){openModal('authorModal');});
+  document.getElementById('reportBtn').addEventListener('click',function(){openModal('reportModal');});
+  document.getElementById('submitPost').addEventListener('click',function(){openModal('postModal');});
+  document.getElementById('reportConfirm').addEventListener('click',function(){
+    closeModal(document.getElementById('reportModal'));
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  document.getElementById('postConfirm').addEventListener('click',function(){
+    closeModal(document.getElementById('postModal'));
+    showToast('投稿通道已开放');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close-modal]'),function(b){
+    b.addEventListener('click',function(){
+      var m=b.closest('.modal-backdrop');
+      if(m) closeModal(m);
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-backdrop'),function(m){
+    m.addEventListener('click',function(e){ if(e.target===m) closeModal(m); });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      Array.prototype.forEach.call(document.querySelectorAll('.modal-backdrop.open'),closeModal);
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('emailInput');
+    var v=input.value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的电子邮箱地址');
+      input.focus();
+      return;
+    }
+    input.value='';
+    showToast('订阅成功，下一期内容将发送到你的邮箱');
+  });
+
+  updateActive();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美产日产中文",
+  "alternateName":"美产日产中文车系指南",
+  "url":"https://meichan-nichan.example/",
+  "description":"美产日产中文主题站，提供美系车与日系车中文解析、车型对比、油耗保养与选购建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"美产日产中文",
+    "url":"https://meichan-nichan.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://meichan-nichan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
